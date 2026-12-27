@@ -1,16 +1,16 @@
 class Solution:
-    def subsets(self, nums: List[int]) -> List[List[int]]:
+    def subset(self,nums,indx,ds,ans):
+        if indx==len(nums):
+            ans.append(ds.copy())
+            return
+        ds.append(nums[indx])
+        self.subset(nums,indx+1,ds,ans)
+        ds.pop()
+        self.subset(nums,indx+1,ds,ans)
+    def subsets(self, nums: list[int]) -> list[list[int]]:
+        ds=[]
         ans=[]
-
-        def backtrack(index,path):
-            if index==len(nums):
-                ans.append(path[:])
-                return
-            path.append(nums[index])
-            backtrack(index+1,path)
-
-            path.pop()
-            backtrack(index+1,path)
-
-        backtrack(0,[])
+        self.subset(nums,0,ds,ans)
         return ans
+
+        
