@@ -1681,6 +1681,7 @@
 | [0196-delete-duplicate-emails](https://github.com/Sagnik120/Leetcode/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/Sagnik120/Leetcode/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/Sagnik120/Leetcode/tree/master/0511-game-play-analysis-i) |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/Sagnik120/Leetcode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/Sagnik120/Leetcode/tree/master/0595-big-countries) |
 ## Quicksort
 |  |
